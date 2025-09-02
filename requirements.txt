@@ -1,0 +1,8 @@
+PyQt6==6.9.1
+opencv-python
+torch
+tensorboard
+mlflow
+ultralytics
+numpy
+easyocr
